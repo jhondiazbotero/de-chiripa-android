@@ -1,0 +1,72 @@
+{
+  "packageId": "io.github.jhondiazbotero.dechiripa",
+  "host": "jhondiazbotero.github.io",
+  "name": "¡De Chiripa!",
+  "launcherName": "De Chiripa",
+  "display": "standalone",
+  "themeColor": "#0A0B0F",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#0A0B0F",
+  "enableNotifications": false,
+  "startUrl": "/de-chiripa/",
+  "iconUrl": "https://jhondiazbotero.github.io/de-chiripa/assets/icons/icon-512.png",
+  "maskableIconUrl": "https://jhondiazbotero.github.io/de-chiripa/assets/icons/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "dechiripa"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "Ruleta",
+      "shortName": "Ruleta",
+      "url": "https://jhondiazbotero.github.io/de-chiripa/#ruleta",
+      "chosenIconUrl": "https://jhondiazbotero.github.io/de-chiripa/assets/icons/icon-192.png"
+    },
+    {
+      "name": "Dados",
+      "shortName": "Dados",
+      "url": "https://jhondiazbotero.github.io/de-chiripa/#dados",
+      "chosenIconUrl": "https://jhondiazbotero.github.io/de-chiripa/assets/icons/icon-192.png"
+    },
+    {
+      "name": "Moneda",
+      "shortName": "Moneda",
+      "url": "https://jhondiazbotero.github.io/de-chiripa/#moneda",
+      "chosenIconUrl": "https://jhondiazbotero.github.io/de-chiripa/assets/icons/icon-192.png"
+    },
+    {
+      "name": "Números al azar",
+      "shortName": "Números al azar",
+      "url": "https://jhondiazbotero.github.io/de-chiripa/#numeros",
+      "chosenIconUrl": "https://jhondiazbotero.github.io/de-chiripa/assets/icons/icon-192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-core",
+  "webManifestUrl": "https://jhondiazbotero.github.io/de-chiripa/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://jhondiazbotero.github.io/de-chiripa/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [],
+  "appVersion": "1.0.0"
+}
